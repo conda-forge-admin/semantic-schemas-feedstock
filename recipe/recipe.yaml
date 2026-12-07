@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.0"
+  version: "0.8.0"
 
 package:
   name: semantic-schemas
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/semantic-schemas/semantic_schemas-${{ version }}.tar.gz
-  sha256: 84abd8548e7f51e64747a95469db5cf70eee03ceb7698cf479f45d960f72cd8d
+  sha256: 3bab5119511b32424ffad9732a1527641c537f337367093861c7bf83f8165f89
 
 build:
   number: 0
